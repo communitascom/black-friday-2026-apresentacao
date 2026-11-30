@@ -28,9 +28,38 @@ dd{margin:3px 0 0;font-size:14px;line-height:21px}.m{color:var(--mut)}.cnt{text-
 iframe.mail{border:0;width:624px;max-width:100%;background:#ECEBF3;display:block;height:1500px}
 body.mob iframe.mail{width:375px}
 @media(max-width:900px){.card{grid-template-columns:1fr}}
+.fr3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 28px}
+.fr3>div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.fr3 .k{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--mut)}
+.fr3 h2{font-size:19px;margin:6px 0 8px}
+.fr3 p{font-size:14px;line-height:21px;color:#3b3850;margin:0 0 10px}
+.fr3 .ml{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.fr3 .ml a{background:#07060F;color:#fff;text-decoration:none;font-size:12px;font-weight:700;border-radius:999px;padding:5px 12px}
+.fr3 .ml a:hover{background:#3D66FF}
+.fr3 .df{border-top:1px solid var(--line);padding-top:10px;margin-top:10px;font-size:13px;line-height:19px;color:var(--mut)}
+.top{margin:0 0 14px;font-size:14px;line-height:21px;color:var(--mut);max-width:820px}.top b{color:var(--ink)}
+@media(max-width:900px){.fr3{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="row"><h1>Prorrogação · E-mails por público</h1><div class="pbs"><button class="pb" data-p="a">A · Pediram cupom, sem negócio no CRM</button><button class="pb" data-p="b">B · Pediram cupom, negócio aberto</button><button class="pb" data-p="c">C · Leads da campanha, sem cupom</button><button class="pb" data-p="d">D · Restante da base</button></div><div class="tg"><button class="on" data-w="d">Computador</button><button data-w="m">Celular</button></div></div><nav class="sub" data-p="a" hidden><a href="#a1-cupom-prorrogado">A1 · ter 1/12</a><a href="#a2-faltam-2-dias">A2 · qui 03/12</a><a href="#a3-ultimo-dia">A3 · sex 04/12</a></nav><nav class="sub" data-p="b" hidden><a href="#b1-cupom-estendido">B1 · ter 1/12</a><a href="#b2-ultimo-dia">B2 · sex 04/12</a></nav><nav class="sub" data-p="c" hidden><a href="#c1-mais-uma-chance">C1 · ter 1/12</a><a href="#c2-ultimo-dia">C2 · sex 04/12</a></nav><nav class="sub" data-p="d" hidden><a href="#d1-geral-prorrogada">D1 · ter 1/12</a></nav></header>
-<main><div class="pub" id="pub-a" hidden><p class="intro"><b>Pediram cupom, sem negócio no CRM.</b> Quem pediu o cupom na LP e ainda não tem negócio aberto no CRM. O e-mail traz o cupom e o curso de cada pessoa (variáveis do RD), com botão para o curso e outro para o WhatsApp. Todos os links levam para a LP ou para o curso, com <code>utm_term=cupom-sem-negocio</code>.</p><section class="card" id="a1-cupom-prorrogado">
+<main><p class="top"><b>Como a prorrogação chega a cada pessoa.</b> Oito e-mails em três frentes, conforme o que a pessoa já fez na campanha. A oferta é a mesma (até 70%, até sexta, 4/12, 23h59). O que muda é o texto, o botão e o dia do envio.</p>
+<div class="fr3">
+<div><div class="k">Frente 1</div><h2>Quem já pediu o cupom</h2>
+<p>Já tem o cupom BF40, BF50 ou BF70 e o curso escolhido. A mensagem é “o seu cupom foi prorrogado”, com o cupom e o curso da própria pessoa. Dois públicos:</p>
+<p><b>A · sem negócio no CRM:</b> botão para o curso e botão de WhatsApp. Três envios, que sobem a urgência: ter, qui, sex.<br><b>B · negócio aberto:</b> texto de retomada do atendimento e botão para falar com a equipe. Dois envios: ter, sex.</p>
+<div class="ml"><a href="#a1-cupom-prorrogado">A1 ter</a><a href="#a2-faltam-2-dias">A2 qui</a><a href="#a3-ultimo-dia">A3 sex</a><a href="#b1-cupom-estendido">B1 ter</a><a href="#b2-ultimo-dia">B2 sex</a></div>
+<div class="df">Diferença entre A e B: A empurra para a compra; B reconhece a conversa que já existe com a equipe.</div></div>
+<div><div class="k">Frente 2</div><h2>Leads da campanha, sem cupom</h2>
+<p>Vieram da campanha, mas ainda não pediram o cupom. A mensagem é “mais uma chance”: o botão leva para a página da oferta, onde a pessoa escolhe o curso e pede o cupom.</p>
+<p><b>C:</b> dois envios, na terça (mais uma chance) e na sexta (último dia).</p>
+<div class="ml"><a href="#c1-mais-uma-chance">C1 ter</a><a href="#c2-ultimo-dia">C2 sex</a></div>
+<div class="df">Diferença: sem cupom e sem curso na mensagem; o foco é pedir o cupom.</div></div>
+<div><div class="k">Frente 3</div><h2>Restante da base</h2>
+<p>Quem recebe os e-mails da Vanzolini, mas não participou da campanha. Um único aviso, na terça: a Black Friday foi prorrogada, com os três cupons por tipo de curso.</p>
+<p><b>D:</b> um envio, com botão para ver os cursos e pedir o cupom.</p>
+<div class="ml"><a href="#d1-geral-prorrogada">D1 ter</a></div>
+<div class="df">Diferença: é a mensagem mais leve, para não pressionar quem não pediu nada.</div></div>
+</div>
+<div class="pub" id="pub-a" hidden><p class="intro"><b>Pediram cupom, sem negócio no CRM.</b> Quem pediu o cupom na LP e ainda não tem negócio aberto no CRM. O e-mail traz o cupom e o curso de cada pessoa (variáveis do RD), com botão para o curso e outro para o WhatsApp. Todos os links levam para a LP ou para o curso, com <code>utm_term=cupom-sem-negocio</code>.</p><section class="card" id="a1-cupom-prorrogado">
   <aside>
     <div class="tag">A1 · ter 01/12</div>
     <dl>
