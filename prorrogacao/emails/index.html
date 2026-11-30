@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prorrogação · E-mails por público</title>
+<style>
+:root{--bg:#F4F3F8;--ink:#16141F;--mut:#6B6880;--line:#DEDCE8;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#07060F;color:#fff;padding:12px 24px}
+header .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0;font-weight:700}
+.pbs{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.pb,.tg button{background:#14122A;color:#C9D4FF;border:1px solid #2E2B4A;border-radius:999px;font-size:13px;padding:5px 12px;cursor:pointer}
+.pb:hover{background:#1B1838}
+.pb.on,.tg button.on{background:#3D66FF;color:#fff;border-color:#3D66FF}
+.tg{display:flex;gap:4px}
+.sub{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.sub[hidden]{display:none}
+.sub a{color:#C9D4FF;text-decoration:none;font-size:13px;padding:4px 10px;border:1px solid #2E2B4A;border-radius:999px}.sub a:hover{background:#1B1838}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 80px}
+.pub[hidden]{display:none}
+.intro{color:var(--mut);font-size:14px;line-height:21px;margin:0 0 20px;max-width:760px}.intro b{color:var(--ink)}
+code{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#E8E6F2;border-radius:4px;padding:1px 5px}
+.card{display:grid;grid-template-columns:320px 1fr;gap:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:24px;scroll-margin-top:110px}
+.tag{display:inline-block;background:#07060F;color:#fff;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;padding:5px 12px;margin-bottom:14px}
+dl{margin:0}dt{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mut);font-weight:700;margin-top:14px}
+dd{margin:3px 0 0;font-size:14px;line-height:21px}.m{color:var(--mut)}.cnt{text-transform:none;letter-spacing:0;font-weight:400}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:18px;word-break:break-all}
+.frame{display:flex;justify-content:center;background:#ECEBF3;border-radius:12px;padding:16px}
+iframe.mail{border:0;width:624px;max-width:100%;background:#ECEBF3;display:block;height:1500px}
+body.mob iframe.mail{width:375px}
+@media(max-width:900px){.card{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="row"><h1>Prorrogação · E-mails por público</h1><div class="pbs"><button class="pb" data-p="a">A · Pediram cupom, sem negócio no CRM</button><button class="pb" data-p="b">B · Pediram cupom, negócio aberto</button><button class="pb" data-p="c">C · Leads da campanha, sem cupom</button><button class="pb" data-p="d">D · Restante da base</button></div><div class="tg"><button class="on" data-w="d">Computador</button><button data-w="m">Celular</button></div></div><nav class="sub" data-p="a" hidden><a href="#a1-cupom-prorrogado">A1 · ter 1/12</a><a href="#a2-faltam-2-dias">A2 · qui 03/12</a><a href="#a3-ultimo-dia">A3 · sex 04/12</a></nav><nav class="sub" data-p="b" hidden><a href="#b1-cupom-estendido">B1 · ter 1/12</a><a href="#b2-ultimo-dia">B2 · sex 04/12</a></nav><nav class="sub" data-p="c" hidden><a href="#c1-mais-uma-chance">C1 · ter 1/12</a><a href="#c2-ultimo-dia">C2 · sex 04/12</a></nav><nav class="sub" data-p="d" hidden><a href="#d1-geral-prorrogada">D1 · ter 1/12</a></nav></header>
+<main><div class="pub" id="pub-a" hidden><p class="intro"><b>Pediram cupom, sem negócio no CRM.</b> Quem pediu o cupom na LP e ainda não tem negócio aberto no CRM. O e-mail traz o cupom e o curso de cada pessoa (variáveis do RD), com botão para o curso e outro para o WhatsApp. Todos os links levam para a LP ou para o curso, com <code>utm_term=cupom-sem-negocio</code>.</p><section class="card" id="a1-cupom-prorrogado">
+  <aside>
+    <div class="tag">A1 · ter 01/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">71 caracteres</span></dt><dd>Seu cupom {{ lead.cf_bf26_cupom }} foi prorrogado: vale até sexta, 4/12</dd>
+      <dt>Pré-cabeçalho</dt><dd>O mesmo desconto no curso que você escolheu, agora até sexta às 23h59.</dd>
+      <dt>Faixa do topo</dt><dd>Prorrogado até sexta, 4/12</dd>
+      <dt>Chamada</dt><dd>A Black Friday foi prorrogada, e o seu cupom também.<br><span class="m">Você pediu o cupom para {{ lead.cf_bf26_curso }}. O desconto é o mesmo, só ganhou mais alguns dias. É mais uma chance de garantir o curso com preço de Black Friday.</span></dd>
+      <dt>Botões</dt><dd>Garantir o curso agora · Tirar uma dúvida no WhatsApp</dd>
+      <dt>Variáveis do RD</dt><dd class="mono">{{ lead.cf_bf26_cupom }}<br>{{ lead.cf_bf26_curso }}<br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Letícia</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=a1-cupom-prorrogado<br>utm_term=cupom-sem-negocio</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="a1-cupom-prorrogado.html" target="_blank" rel="noopener">emails/a1-cupom-prorrogado.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="a1-cupom-prorrogado.html" title="A1" scrolling="no" loading="lazy"></iframe></div>
+</section><section class="card" id="a2-faltam-2-dias">
+  <aside>
+    <div class="tag">A2 · qui 03/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">64 caracteres</span></dt><dd>Faltam 2 dias: seu cupom {{ lead.cf_bf26_cupom }} vale até sexta</dd>
+      <dt>Pré-cabeçalho</dt><dd>Depois de sexta, 4/12, o curso volta ao preço normal.</dd>
+      <dt>Faixa do topo</dt><dd>Faltam 2 dias</dd>
+      <dt>Chamada</dt><dd>Você tem mais 2 dias para aproveitar o desconto.<br><span class="m">O seu cupom para {{ lead.cf_bf26_curso }} vale até sexta, às 23h59. Depois disso, o curso volta ao preço normal, e alguns cursos têm vagas limitadas.</span></dd>
+      <dt>Botões</dt><dd>Garantir o curso agora · Tirar uma dúvida no WhatsApp</dd>
+      <dt>Variáveis do RD</dt><dd class="mono">{{ lead.cf_bf26_cupom }}<br>{{ lead.cf_bf26_curso }}<br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Gráfico</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=a2-faltam-2-dias<br>utm_term=cupom-sem-negocio</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="a2-faltam-2-dias.html" target="_blank" rel="noopener">emails/a2-faltam-2-dias.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="a2-faltam-2-dias.html" title="A2" scrolling="no" loading="lazy"></iframe></div>
+</section><section class="card" id="a3-ultimo-dia">
+  <aside>
+    <div class="tag">A3 · sex 04/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">66 caracteres</span></dt><dd>Último dia: seu cupom {{ lead.cf_bf26_cupom }} acaba hoje às 23h59</dd>
+      <dt>Pré-cabeçalho</dt><dd>Garanta o curso que você escolheu com o desconto da Black Friday.</dd>
+      <dt>Faixa do topo</dt><dd>Último dia</dd>
+      <dt>Chamada</dt><dd>Hoje é o último dia para você usar o seu cupom.<br><span class="m">Use o {{ lead.cf_bf26_cupom }} em {{ lead.cf_bf26_curso }} até as 23h59. A partir de amanhã, o curso volta ao preço normal.</span></dd>
+      <dt>Botões</dt><dd>Garantir o curso agora · Tirar uma dúvida no WhatsApp</dd>
+      <dt>Variáveis do RD</dt><dd class="mono">{{ lead.cf_bf26_cupom }}<br>{{ lead.cf_bf26_curso }}<br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Letícia</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=a3-ultimo-dia<br>utm_term=cupom-sem-negocio</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="a3-ultimo-dia.html" target="_blank" rel="noopener">emails/a3-ultimo-dia.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="a3-ultimo-dia.html" title="A3" scrolling="no" loading="lazy"></iframe></div>
+</section></div><div class="pub" id="pub-b" hidden><p class="intro"><b>Pediram cupom, negócio aberto.</b> Quem pediu o cupom e já tem negócio aberto no CRM. Mesmo bloco de cupom, com texto de retomada do atendimento. Todos os links levam para a LP ou para o curso, com <code>utm_term=cupom-negocio-aberto</code>.</p><section class="card" id="b1-cupom-estendido">
+  <aside>
+    <div class="tag">B1 · ter 01/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">39 caracteres</span></dt><dd>Seu cupom foi estendido até sexta, 4/12</dd>
+      <dt>Pré-cabeçalho</dt><dd>Retome de onde parou: o desconto do curso que você escolheu vale até sexta, às 23h59.</dd>
+      <dt>Faixa do topo</dt><dd>Cupom estendido até 4/12</dd>
+      <dt>Chamada</dt><dd>A vantagem do seu cupom continua valendo.<br><span class="m">A Black Friday Vanzolini foi prorrogada e o seu cupom para {{ lead.cf_bf26_curso }} ganhou mais tempo. Se você já conversou com a nossa equipe, é só retomar de onde parou.</span></dd>
+      <dt>Botões</dt><dd>Continuar minha inscrição · Falar com a nossa equipe</dd>
+      <dt>Variáveis do RD</dt><dd class="mono">{{ lead.cf_bf26_curso }}<br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Letícia</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=b1-cupom-estendido<br>utm_term=cupom-negocio-aberto</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="b1-cupom-estendido.html" target="_blank" rel="noopener">emails/b1-cupom-estendido.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="b1-cupom-estendido.html" title="B1" scrolling="no" loading="lazy"></iframe></div>
+</section><section class="card" id="b2-ultimo-dia">
+  <aside>
+    <div class="tag">B2 · sex 04/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">57 caracteres</span></dt><dd>Último dia para usar o seu cupom {{ lead.cf_bf26_cupom }}</dd>
+      <dt>Pré-cabeçalho</dt><dd>Se ainda tem dúvida sobre o curso, a nossa equipe responde pelo WhatsApp hoje.</dd>
+      <dt>Faixa do topo</dt><dd>Último dia</dd>
+      <dt>Chamada</dt><dd>Hoje é o seu último dia para garantir o desconto.<br><span class="m">Reservamos o {{ lead.cf_bf26_cupom }} para você fazer {{ lead.cf_bf26_curso }} com preço de Black Friday, e ele vale até as 23h59 de hoje. Se ainda tem dúvida, a nossa equipe responde pelo WhatsApp e ajuda você a decidir.</span></dd>
+      <dt>Botões</dt><dd>Garantir o curso agora · Falar com a nossa equipe</dd>
+      <dt>Variáveis do RD</dt><dd class="mono">{{ lead.cf_bf26_cupom }}<br>{{ lead.cf_bf26_curso }}<br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Gráfico</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=b2-ultimo-dia<br>utm_term=cupom-negocio-aberto</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="b2-ultimo-dia.html" target="_blank" rel="noopener">emails/b2-ultimo-dia.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="b2-ultimo-dia.html" title="B2" scrolling="no" loading="lazy"></iframe></div>
+</section></div><div class="pub" id="pub-c" hidden><p class="intro"><b>Leads da campanha, sem cupom.</b> Leads que vieram da campanha e não pediram cupom. O botão leva para a página da oferta, com cursos de todos os temas. Todos os links levam para a LP ou para o curso, com <code>utm_term=lead-campanha-sem-cupom</code>.</p><section class="card" id="c1-mais-uma-chance">
+  <aside>
+    <div class="tag">C1 · ter 01/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">73 caracteres</span></dt><dd>Mais uma chance: até 70% de desconto nos cursos Vanzolini até sexta, 4/12</dd>
+      <dt>Pré-cabeçalho</dt><dd>A Black Friday foi prorrogada. Peça seu cupom e escolha o curso.</dd>
+      <dt>Faixa do topo</dt><dd>Prorrogado até sexta, 4/12</dd>
+      <dt>Chamada</dt><dd>Mais uma chance: a Black Friday Vanzolini foi prorrogada.<br><span class="m">Prorrogamos a oferta: você garante até 70% de desconto em cursos selecionados. É só escolher o curso, pedir o cupom na página da oferta e usá-lo na inscrição.</span></dd>
+      <dt>Botões</dt><dd>Quero meu cupom · MBAs · Pessoas e Soft Skills</dd>
+      <dt>Variáveis do RD</dt><dd class="mono"><span class="m">Sem variáveis</span><br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Letícia</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=c1-mais-uma-chance<br>utm_term=lead-campanha-sem-cupom</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="c1-mais-uma-chance.html" target="_blank" rel="noopener">emails/c1-mais-uma-chance.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="c1-mais-uma-chance.html" title="C1" scrolling="no" loading="lazy"></iframe></div>
+</section><section class="card" id="c2-ultimo-dia">
+  <aside>
+    <div class="tag">C2 · sex 04/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">70 caracteres</span></dt><dd>Último dia da Black Friday Vanzolini: até 70% de desconto até as 23h59</dd>
+      <dt>Pré-cabeçalho</dt><dd>Hoje é a última chance de pedir o cupom e garantir o curso.</dd>
+      <dt>Faixa do topo</dt><dd>Último dia</dd>
+      <dt>Chamada</dt><dd>Hoje é o último dia da Black Friday Vanzolini.<br><span class="m">Peça o seu cupom na página da oferta e use na inscrição até as 23h59. Alguns cursos têm vagas limitadas.</span></dd>
+      <dt>Botões</dt><dd>Pedir meu cupom agora · MBAs · Pessoas e Soft Skills</dd>
+      <dt>Variáveis do RD</dt><dd class="mono"><span class="m">Sem variáveis</span><br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Gráfico</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=c2-ultimo-dia<br>utm_term=lead-campanha-sem-cupom</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="c2-ultimo-dia.html" target="_blank" rel="noopener">emails/c2-ultimo-dia.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="c2-ultimo-dia.html" title="C2" scrolling="no" loading="lazy"></iframe></div>
+</section></div><div class="pub" id="pub-d" hidden><p class="intro"><b>Restante da base.</b> Base geral. O botão leva para a página da oferta, onde a pessoa escolhe o curso e pede o cupom. Todos os links levam para a LP ou para o curso, com <code>utm_term=base-geral</code>.</p><section class="card" id="d1-geral-prorrogada">
+  <aside>
+    <div class="tag">D1 · ter 01/12</div>
+    <dl>
+      <dt>Assunto <span class="cnt">76 caracteres</span></dt><dd>A Black Friday Vanzolini foi prorrogada: até 70% de desconto até sexta, 4/12</dd>
+      <dt>Pré-cabeçalho</dt><dd>Mais uma chance de escolher o seu curso com cupom de desconto.</dd>
+      <dt>Faixa do topo</dt><dd>Prorrogado até sexta, 4/12</dd>
+      <dt>Chamada</dt><dd>A Black Friday foi prorrogada.<br><span class="m">Se você ainda não aproveitou, ainda dá tempo: até 70% de desconto em cursos selecionados, com cupons de 40%, 50% ou 70% conforme o curso. Escolha o seu e peça o cupom na página da oferta.</span></dd>
+      <dt>Botões</dt><dd>Ver cursos e pedir meu cupom · MBAs · Pessoas e Soft Skills</dd>
+      <dt>Variáveis do RD</dt><dd class="mono"><span class="m">Sem variáveis</span><br><span class="m">A prévia usa BF70 e um curso de exemplo.</span></dd>
+      <dt>Visual</dt><dd>KV da prorrogação, Letícia</dd>
+      <dt>UTM</dt><dd class="mono">utm_source=rd-station<br>utm_medium=email<br>utm_campaign=bf26-prorrogacao<br>utm_content=d1-geral-prorrogada<br>utm_term=base-geral</dd>
+      <dt>Arquivo</dt><dd class="mono"><a href="d1-geral-prorrogada.html" target="_blank" rel="noopener">emails/d1-geral-prorrogada.html ↗</a></dd>
+    </dl>
+  </aside>
+  <div class="frame"><iframe class="mail" src="d1-geral-prorrogada.html" title="D1" scrolling="no" loading="lazy"></iframe></div>
+</section></div></main>
+<script>
+var pubs=[].slice.call(document.querySelectorAll('.pub')),pb=[].slice.call(document.querySelectorAll('.pb')),subs=[].slice.call(document.querySelectorAll('.sub'));
+function show(g){pubs.forEach(function(p){p.hidden=p.id!=='pub-'+g});pb.forEach(function(b){b.classList.toggle('on',b.dataset.p===g)});subs.forEach(function(s){s.hidden=s.dataset.p!==g})}
+pb.forEach(function(b){b.onclick=function(){show(b.dataset.p);window.scrollTo(0,0);history.replaceState(null,'','#'+document.querySelector('#pub-'+b.dataset.p+' .card').id)}});
+function route(){var id=location.hash.slice(1),el=id&&document.getElementById(id);var g=el?(el.closest('.pub')||{}).id:null;show(g?g.slice(4):'a');if(el)setTimeout(function(){el.scrollIntoView()},30)}
+addEventListener('hashchange',route);route();
+document.querySelectorAll('.tg button').forEach(function(b){b.onclick=function(){document.body.classList.toggle('mob',b.dataset.w==='m');document.querySelectorAll('.tg button').forEach(function(x){x.classList.toggle('on',x===b)})}});
+</script></body></html>

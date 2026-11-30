@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday 2026 | Prorrogação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Work+Sans:wght@400;500;600;700;800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#07060C; --noite2:#100E1A; --azul:#3366FF; --azul2:#6E8FFF; --mag:#FF3DDB; --vio:#5B5BFF; --cia:#19E6FF;
+  --txt:#F4F3F8; --cinza:#A39FB8; --cinza2:#77738C; --fio:rgba(255,255,255,.10); --glass:rgba(255,255,255,.045); --verde:#25D366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#030206}
+body{font-family:"Inter Tight",system-ui,sans-serif;color:var(--txt);-webkit-font-smoothing:antialiased;padding:22px 14px 60px}
+.btn{position:fixed;right:18px;top:14px;z-index:50;background:#fff;color:#07060C;border:0;border-radius:99px;padding:9px 18px;font:600 14px "Inter Tight",sans-serif;cursor:pointer}
+.frame{position:relative;width:min(100%,1280px);aspect-ratio:16/9;margin:0 auto 22px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.slide{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;transform:scale(var(--s,.8));overflow:hidden;color:var(--txt);
+  background:radial-gradient(70% 60% at 100% 0%,rgba(91,91,255,.16),transparent 60%),radial-gradient(50% 50% at 0% 100%,rgba(255,61,219,.07),transparent 70%),var(--noite)}
+body.present{padding:0;background:#000;overflow:hidden}
+body.present .frame{display:none}
+body.present .frame.on{display:block;position:fixed;inset:0;width:100vw;height:100vh;margin:0;border-radius:0;aspect-ratio:auto;background:#000;box-shadow:none}
+body.present .btn{opacity:.2}
+
+/* fundos */
+.tone{background:
+  radial-gradient(55% 75% at 88% 18%,rgba(255,61,219,.55),transparent 62%),
+  radial-gradient(60% 75% at 62% 92%,rgba(91,91,255,.65),transparent 62%),
+  radial-gradient(45% 55% at 8% 8%,rgba(51,102,255,.30),transparent 70%),
+  var(--noite)}
+.tone::after{content:"";position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cyan{background:radial-gradient(60% 70% at 100% 0%,rgba(25,230,255,.20),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(45,107,255,.18),transparent 70%),var(--noite)}
+
+/* tipografia */
+.pad{position:absolute;left:96px;right:96px;top:76px}
+.kick{display:flex;align-items:center;gap:12px;font:600 14px "Work Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9DB3FF}
+.kick::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--mag),var(--vio));box-shadow:0 0 10px rgba(255,61,219,.7)}
+h1,h2{font-family:"Unbounded",sans-serif;font-weight:700;letter-spacing:-.035em}
+h2{font-size:58px;line-height:1.02;margin-top:18px}
+h3{font-family:"Work Sans",sans-serif;font-weight:600;letter-spacing:-.015em}
+.lead{font-size:22px;line-height:1.45;color:var(--cinza);margin-top:16px;max-width:900px}
+.num{position:absolute;right:96px;bottom:38px;font:500 13px "Work Sans";letter-spacing:.12em;color:var(--cinza2)}
+.src{position:absolute;left:96px;bottom:38px;font-size:13.5px;color:var(--cinza2);max-width:1200px}
+.lab{font:600 12.5px "Work Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-top:14px}
+.note{font-size:17px;line-height:1.45;color:var(--cinza);margin-top:6px}
+.big{font:900 76px "Unbounded";letter-spacing:-.05em;line-height:.95;color:#fff}
+.blue{color:var(--azul2)}
+.grad{background:linear-gradient(90deg,#fff 0%,#C8CCFF 60%,#FF9BEE 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* eco (assinatura tipográfica da campanha) */
+.eco{position:relative;display:inline-block;font:900 300px/.82 "Unbounded";letter-spacing:-.06em;color:#fff;isolation:isolate}
+.eco::before,.eco::after{content:attr(data-t);position:absolute;left:0;top:0;color:transparent;-webkit-text-stroke:2px #A78BFF;z-index:-1}
+.eco::before{transform:translateY(-38px);opacity:.5}
+.eco::after{transform:translateY(-76px);opacity:.22}
+
+/* grids e cartões */
+.grid{position:absolute;left:96px;right:96px;display:grid;gap:20px}
+.card{background:var(--glass);border:1px solid var(--fio);border-radius:22px;padding:30px 32px;backdrop-filter:blur(6px)}
+.card h3{font-size:26px;line-height:1.15}
+.card p{font-size:18px;line-height:1.45;color:var(--cinza);margin-top:10px}
+.card .n{font:900 15px "Unbounded";color:var(--azul2);margin-bottom:16px;letter-spacing:.02em}
+.card.hi{border-color:rgba(110,143,255,.55);background:linear-gradient(160deg,rgba(51,102,255,.20),rgba(91,91,255,.05) 60%)}
+
+table.t{width:100%;border-collapse:collapse;font-size:20px}
+table.t th{font:600 12.5px "Work Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);text-align:left;padding:0 16px 14px;border-bottom:1px solid rgba(255,255,255,.35)}
+table.t td{padding:15px 16px;border-bottom:1px solid var(--fio);vertical-align:top}
+table.t td.k{font-weight:600}
+table.t code{font:600 17px "Work Sans";background:rgba(51,102,255,.18);color:#AFC2FF;padding:4px 10px;border-radius:8px;border:1px solid rgba(110,143,255,.3)}
+
+/* artes em tamanho real, reduzidas com zoom */
+.sc{zoom:var(--z,.3);flex:none}
+.art{position:relative;overflow:hidden;background:var(--noite);color:#fff;font-family:"Work Sans",sans-serif}
+.a45{width:1080px;height:1350px}.a11{width:1080px;height:1080px}.a916{width:1080px;height:1920px}
+.art .lk{position:absolute;pointer-events:none}
+.art .lk img{display:block;width:100%}
+.art .halo{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(91,91,255,.32),rgba(255,61,219,.10) 45%,transparent 70%)}
+.art .ate{position:absolute;font:900 64px "Unbounded";letter-spacing:-.02em}
+.art .pct{position:absolute;font:900 300px/0.82 "Unbounded";letter-spacing:-.05em;color:var(--azul)}
+.art .dd{position:absolute;font:800 92px/1 "Work Sans";letter-spacing:-.035em}
+.art .sel{position:absolute;font:500 46px/1.1 "Work Sans"}
+.art .chip{position:absolute;font:700 34px "Unbounded";letter-spacing:.02em;text-transform:uppercase;border:3px solid var(--mag);color:#fff;border-radius:99px;padding:14px 30px 16px;box-shadow:0 0 22px rgba(255,61,219,.45),inset 0 0 14px rgba(255,61,219,.25)}
+.art .cta{position:absolute;background:var(--azul);border-radius:99px;padding:20px 42px 22px;font:600 36px "Work Sans";color:#fff;white-space:nowrap}
+.art .logo{position:absolute;height:78px}
+.art .cut{position:absolute;left:0;right:0;height:8px;background:var(--azul)}
+.art .cupom{position:absolute;border:3px dashed #8EA6FF;border-radius:18px;padding:16px 30px;font:700 40px "Unbounded";letter-spacing:.04em}
+.art .cupom small{display:block;font:500 24px "Work Sans";letter-spacing:.06em;color:#9DB3FF;margin-bottom:4px}
+.art .neon{position:absolute;width:360px;height:340px;background:url(assets/simbolo-neon.png) 0 0/360px 370px no-repeat}
+
+/* e-mail */
+.em{width:600px;background:#fff;font-family:"Work Sans";color:#16141F}
+.em .hd{height:270px;background:var(--noite);position:relative;overflow:hidden}
+.em .bd{padding:34px 40px}
+.em h4{font-size:30px;line-height:1.15;letter-spacing:-.02em}
+.em p{font-size:17px;line-height:1.5;color:#555168;margin-top:14px}
+.em .cp{margin-top:22px;border:2px dashed var(--azul);border-radius:12px;padding:14px;text-align:center;font:700 26px "Unbounded";color:var(--azul)}
+.em .cp small{display:block;font:500 13px "Work Sans";letter-spacing:.08em;color:#6B6880;text-transform:uppercase}
+.em .b{display:block;margin:22px auto 0;width:max-content;background:var(--azul);color:#fff;border-radius:99px;padding:15px 34px;font-weight:600;font-size:18px}
+.em .ft{background:#F1F0F6;padding:20px 40px;font-size:13px;color:#6B6880}
+
+/* whatsapp */
+.ph{width:380px;height:760px;border-radius:46px;background:#1A1824;padding:12px;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 80px rgba(91,91,255,.35)}
+.ph .sc2{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#ECE5DD;display:flex;flex-direction:column;color:#111}
+.ph .top{background:#075E54;color:#fff;padding:40px 18px 14px;display:flex;align-items:center;gap:12px;font:600 17px "Work Sans"}
+.ph .top span{width:38px;height:38px;border-radius:50%;background:#fff url(assets/vanzo-simbolo-primary.png) center/70% no-repeat}
+.ph .msgs{padding:16px 14px;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.4}
+.ph .m{background:#fff;border-radius:10px;padding:10px 12px;max-width:88%;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.ph .m img{width:100%;border-radius:6px;display:block;margin-bottom:8px}
+.ph .m .d{font-size:11px;color:#8A8A8A;text-align:right;margin-top:4px}
+.ph .m .bt{border-top:1px solid #eee;margin:8px -12px -10px;padding:10px;text-align:center;color:#0A7CFF;font-weight:600}
+
+/* vídeo em loop */
+@keyframes v1{0%,18%{opacity:1}21%,100%{opacity:0}}
+@keyframes v2{0%,19%{opacity:0}22%,38%{opacity:1}41%,100%{opacity:0}}
+@keyframes v3{0%,39%{opacity:0}42%,58%{opacity:1}61%,100%{opacity:0}}
+@keyframes v4{0%,59%{opacity:0}62%,78%{opacity:1}81%,100%{opacity:0}}
+@keyframes v5{0%,79%{opacity:0}82%,97%{opacity:1}100%{opacity:0}}
+.vf{position:absolute;inset:0}
+.vf1{animation:v1 15s infinite}.vf2{animation:v2 15s infinite}.vf3{animation:v3 15s infinite}.vf4{animation:v4 15s infinite}.vf5{animation:v5 15s infinite}
+@keyframes glow{0%,100%{opacity:.85}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.vf1,.vf2,.vf3,.vf4,.vf5{animation:none}.vf2,.vf3,.vf4,.vf5{opacity:0}}
+
+.pic{display:block;border-radius:12px}
+.lift{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 60px rgba(0,0,0,.55)}
+.glowbox{box-shadow:0 0 0 1px rgba(110,143,255,.5),0 0 60px rgba(91,91,255,.35)}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--azul);border:5px solid var(--noite);box-shadow:0 0 14px rgba(51,102,255,.8);margin-left:-1px}
+.dot.m{background:var(--mag);box-shadow:0 0 16px rgba(255,61,219,.9)}
+/* mecânica: passos verticais */
+.flowv .st{display:flex;gap:16px;align-items:center;font:600 21px/1.25 "Work Sans"}
+.flowv .st i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:900 15px Unbounded;font-style:normal;background:rgba(51,102,255,.2);border:1px solid rgba(110,143,255,.5);color:#C8D3FF}
+.flowv .ar{margin-left:18px;width:2px;height:14px;background:rgba(255,255,255,.2)}
+/* LP: mock do cadastro do cupom */
+.mock-lp{height:380px;border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--fio);
+  background:radial-gradient(60% 70% at 30% 30%,rgba(91,91,255,.35),transparent 70%),radial-gradient(50% 60% at 80% 80%,rgba(255,61,219,.18),transparent 70%),#0B0A14}
+.mock-hero{position:absolute;inset:0;padding:40px 34px;display:flex;flex-direction:column;gap:12px}
+.mock-hero b{font:900 64px/1 Unbounded;letter-spacing:-.05em;color:var(--azul2)}
+.mock-hero span{font:600 20px "Work Sans";max-width:16ch}
+.mock-btn{display:inline-block;align-self:flex-start;margin-top:auto;background:var(--azul);color:#fff;font:600 18px "Work Sans";font-style:normal;padding:14px 26px;border-radius:99px}
+.mock-btn.pulse{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(51,102,255,.6)}50%{box-shadow:0 0 0 14px rgba(51,102,255,0)}}
+.mock-modal{position:absolute;left:28px;right:28px;top:28px;bottom:28px;background:#16142A;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.mock-modal b{font:700 22px "Work Sans"}
+.mock-in{border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:10px 14px;font-size:15px;color:#8C88A2}
+.mock-cp{display:flex;justify-content:space-between;align-items:center;border:2px dashed #8EA6FF;border-radius:12px;padding:14px 16px;font:900 26px Unbounded;letter-spacing:.02em}
+.mock-cp em{font:600 14px "Work Sans";font-style:normal;background:var(--azul);padding:7px 12px;border-radius:99px}
+.mock-pk{display:flex;justify-content:space-between;align-items:center;border-radius:12px;padding:13px 16px;font:900 22px Unbounded;letter-spacing:-.02em;background:color-mix(in srgb,var(--c) 30%,transparent);border:1px solid var(--c)}
+.mock-pk em{font:600 14px "Work Sans";font-style:normal;color:#E8E4F5}
+.mock-pk.pulse{animation:pulse2 1.8s ease-in-out infinite}@keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(212,42,181,.6)}50%{box-shadow:0 0 0 12px rgba(212,42,181,0)}}
+.mock-btn:not(.pulse){margin-top:auto;align-self:stretch;text-align:center}
+@media (prefers-reduced-motion:reduce){.mock-btn.pulse{animation:none}}
+/* tags de pendência */
+.tagx{display:inline-flex;align-items:center;gap:10px;font:700 15px "Work Sans";letter-spacing:.06em;text-transform:uppercase;color:#1A1200;background:#FFB547;border-radius:99px;padding:9px 18px 9px 14px;box-shadow:0 0 26px rgba(255,181,71,.45)}
+.tagx::before{content:"";width:9px;height:9px;border-radius:50%;background:#1A1200;animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.tagx::before{animation:none}}
+/* cupons 40/50/70 */
+.cp3{--c:#3366FF;display:flex;align-items:center;gap:22px;border-radius:20px;padding:20px 26px;background:linear-gradient(120deg,color-mix(in srgb,var(--c) 34%,transparent),rgba(255,255,255,.03) 70%);border:1px solid color-mix(in srgb,var(--c) 70%,transparent);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
+.cp3.c50{--c:#7B3FF2}.cp3.c70{--c:#D42AB5}
+.cp3 .pc{font:900 56px/1 Unbounded;letter-spacing:-.05em;color:#fff;flex:none;width:215px}
+.cp3 .pc small{display:block;font:700 15px "Work Sans";letter-spacing:.14em;margin-top:6px;color:rgba(255,255,255,.75)}
+.cp3 h3{font-size:25px}
+.cp3 code{font:700 17px "Work Sans";letter-spacing:.06em;color:#fff;background:var(--c);border-radius:8px;padding:5px 11px;margin-left:auto;flex:none}
+.chips3{display:inline-flex;gap:6px}.chips3 code{background:none!important;border:0!important;padding:4px 9px!important;color:#fff!important;border-radius:7px!important}
+.chips3 code:nth-child(1){background:#3366FF!important}.chips3 code:nth-child(2){background:#7B3FF2!important}.chips3 code:nth-child(3){background:#D42AB5!important}
+.btnx{display:inline-flex;align-items:center;gap:10px;background:var(--azul);color:#fff;text-decoration:none;font:600 19px "Work Sans";padding:15px 26px;border-radius:99px;box-shadow:0 0 30px rgba(51,102,255,.55)}
+.line{position:absolute;left:96px;right:96px;height:2px;background:linear-gradient(90deg,rgba(255,255,255,.25),rgba(255,255,255,.05))}
+
+.lk{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:600 17px "Work Sans";border:1px solid rgba(110,143,255,.45);background:rgba(51,102,255,.14);border-radius:99px;padding:9px 18px}
+.lk:hover{background:rgba(51,102,255,.35)}.lk i{font-style:normal;color:#9DB3FF}
+.stage{background:#2A2738;border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:26px}
+.band2{display:inline-flex;gap:14px;align-items:baseline;background:#FF3DDB;color:#07060F;border-radius:14px;padding:16px 30px 18px;font:600 40px "Work Sans"}
+.band2 b{font:900 42px Unbounded;letter-spacing:-.03em}
+.pill{display:inline-block;background:#FF3DDB;color:#07060F;border-radius:99px;font:900 40px Unbounded;letter-spacing:.03em;padding:16px 38px 18px}
+</style>
+</head>
+<body>
+<button class="btn" id="btn">Apresentar (P)</button>
+<div class="frame"><section class="slide tone">
+<div style="position:absolute;left:96px;top:80px" class="kick">Fundação Vanzolini · Communitas</div>
+<div style="position:absolute;left:96px;bottom:104px"><h1 style="font-size:150px;line-height:.9;font-weight:900;letter-spacing:-.055em">Black<br>Friday<br><span style="color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.85)">2026</span></h1>
+<div style="margin-top:40px"><span class="pill">PRORROGADA</span></div>
+<div style="margin-top:22px"><span class="band2">Mais uma chance: <b>até sexta, 4/12</b></span></div></div>
+<div style="position:absolute;right:96px;bottom:110px;text-align:right;font:500 18px 'Work Sans';color:#DCD8F0;line-height:1.6">KV da prorrogação<br>Novembro de 2026</div></section></div>
+<div class="frame"><section class="slide"><div class="pad"><div class="kick">KV</div></div><div style="position:absolute;right:96px;top:70px;display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#06210F;font:800 20px 'Work Sans';letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:10px 24px 11px"><span style="font-size:22px">✓</span>Aprovado</div>
+<div style="position:absolute;left:0;right:0;top:100px;display:flex;justify-content:center;gap:50px">
+<div class="stage"><img class="pic" src="assets/anuncios/4x5-1080x1350-leticia.jpg" alt="KV com a Letícia" style="height:640px"></div>
+<div class="stage"><img class="pic" src="assets/anuncios/4x5-1080x1350-grafico.jpg" alt="KV gráfico" style="height:640px"></div></div>
+<div style="position:absolute;left:0;right:0;top:812px;display:flex;justify-content:center;gap:50px"><div class="lab" style="width:512px;text-align:center;margin:0">Com a Letícia</div><div class="lab" style="width:512px;text-align:center;margin:0">Gráfico</div></div><div class="num">02</div></section></div>
+<div class="frame"><section class="slide">
+<div class="pad"><div class="kick">O que será feito</div><h2>Prorrogação e mecânica</h2></div>
+<div class="grid" style="top:250px;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:20px">
+<div class="card hi"><div class="lab" style="margin:0">Oferta</div><div class="big" style="font-size:60px;margin-top:16px">Até 70%</div><p>mesma oferta e mesmos cupons BF40, BF50 e BF70</p></div>
+<div class="card"><div class="lab" style="margin:0">Novo prazo</div><div class="big" style="font-size:42px;margin-top:20px">Sex 4/12</div><p>até as 23h59</p></div>
+<div class="card"><div class="lab" style="margin:0">No ar</div><div class="big" style="font-size:42px;margin-top:20px">Ter 1/12</div><p>comunicação só a partir de terça</p></div>
+<div class="card"><div class="lab" style="margin:0">Mídia</div><div class="big" style="font-size:42px;margin-top:20px">Remarketing</div><p>reforço para quem já conhece</p></div></div>
+<div class="line" style="top:520px"></div>
+<div class="grid" style="top:510px;grid-template-columns:repeat(4,1fr);gap:20px">
+<div><div class="dot"></div><div style="font:900 26px Unbounded;letter-spacing:-.04em;margin-top:26px">01</div><h3 style="font-size:23px;margin-top:10px">Cupom estendido</h3><p class="note">O mesmo cupom vale até 4/12, às 23h59.</p></div>
+<div><div class="dot"></div><div style="font:900 26px Unbounded;letter-spacing:-.04em;margin-top:26px">02</div><h3 style="font-size:23px;margin-top:10px">Quem já pediu cupom</h3><p class="note">Recebe e-mail e vê os anúncios de remarketing com “Aproveite agora”.</p></div>
+<div><div class="dot"></div><div style="font:900 26px Unbounded;letter-spacing:-.04em;margin-top:26px">03</div><h3 style="font-size:23px;margin-top:10px">Quem ainda não pediu</h3><p class="note">Pede o cupom na LP e usa na inscrição.</p></div>
+<div><div class="dot m"></div><div style="font:900 26px Unbounded;letter-spacing:-.04em;margin-top:26px;color:#FF8BEB">04</div><h3 style="font-size:23px;margin-top:10px">Último dia</h3><p class="note">Sexta, 4/12: e-mails e posts de “último dia”.</p></div></div>
+<div class="src">Cinco entregas: posts, anúncios, e-mails, ajustes nas LPs de MBAs e GIFs para as páginas.</div>
+</section></div>
+
+<div class="frame"><section class="slide"><div class="pad"><div class="kick">Entrega 01</div><div style="display:flex;align-items:center;justify-content:space-between;gap:26px;margin-top:18px"><h2 style="margin:0">Posts</h2><div style="display:flex;gap:12px"><a class="btnx" href="pecas.html#posts" target="_blank" rel="noopener">Abrir os posts ↗</a></div></div></div><p class="lead" style="position:absolute;left:96px;top:200px;font-size:20px">Um feed e um stories por dia de comunicação: prorrogada, faltam 2 dias e último dia.</p>
+<div style="position:absolute;left:96px;top:300px;display:flex;gap:24px;align-items:flex-end"><div><a href="assets/posts/feed-ter.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/feed-ter.jpg" alt="Feed · ter 1/12" style="height:320px"></a><div class="lab">Feed · ter 1/12</div></div><div><a href="assets/posts/feed-qui.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/feed-qui.jpg" alt="Feed · qui 3/12" style="height:320px"></a><div class="lab">Feed · qui 3/12</div></div><div><a href="assets/posts/feed-sex.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/feed-sex.jpg" alt="Feed · sex 4/12" style="height:320px"></a><div class="lab">Feed · sex 4/12</div></div><div><a href="assets/posts/story-ter.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/story-ter.jpg" alt="Stories · ter 1/12" style="height:320px"></a><div class="lab">Stories · ter 1/12</div></div><div><a href="assets/posts/story-qui.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/story-qui.jpg" alt="Stories · qui 3/12" style="height:320px"></a><div class="lab">Stories · qui 3/12</div></div><div><a href="assets/posts/story-sex.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/posts/story-sex.jpg" alt="Stories · sex 4/12" style="height:320px"></a><div class="lab">Stories · sex 4/12</div></div></div><div class="num">03</div></section></div>
+<div class="frame"><section class="slide"><div class="pad"><div class="kick">Entrega 02</div><div style="display:flex;align-items:center;justify-content:space-between;gap:26px;margin-top:18px"><h2 style="margin:0">Anúncios</h2><div style="display:flex;gap:12px"><a class="btnx" href="pecas.html#anuncios" target="_blank" rel="noopener">Abrir os anúncios ↗</a><a class="btnx" href="pecas.html#animacoes" target="_blank" rel="noopener">Animações ↗</a></div></div></div><div style="position:absolute;left:96px;top:236px;display:flex;gap:22px;align-items:flex-end"><div><a href="assets/anuncios/4x5-1080x1350-leticia.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/4x5-1080x1350-leticia.jpg" alt="4:5 · Letícia" style="height:380px"></a><div class="lab">4:5 · Letícia</div></div><div><a href="assets/anuncios/4x5-1080x1350-grafico.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/4x5-1080x1350-grafico.jpg" alt="4:5 · Gráfico" style="height:380px"></a><div class="lab">4:5 · Gráfico</div></div><div><a href="assets/anuncios/9x16-1080x1920-leticia.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/9x16-1080x1920-leticia.jpg" alt="9:16 · Letícia" style="height:380px"></a><div class="lab">9:16 · Letícia</div></div><div><a href="assets/anuncios/9x16-1080x1920-grafico.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/9x16-1080x1920-grafico.jpg" alt="9:16 · Gráfico" style="height:380px"></a><div class="lab">9:16 · Gráfico</div></div></div><div style="position:absolute;left:96px;top:690px;display:flex;gap:22px;align-items:flex-end"><div><a href="assets/anuncios/1x1-1080x1080-leticia.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/1x1-1080x1080-leticia.jpg" alt="1:1 · Letícia" style="height:140px"></a><div class="lab">1:1 · Letícia</div></div><div><a href="assets/anuncios/1x1-1080x1080-grafico.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/1x1-1080x1080-grafico.jpg" alt="1:1 · Gráfico" style="height:140px"></a><div class="lab">1:1 · Gráfico</div></div><div><a href="assets/anuncios/linkedin-1200x627-leticia.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/linkedin-1200x627-leticia.jpg" alt="LinkedIn · Letícia" style="height:140px"></a><div class="lab">LinkedIn · Letícia</div></div><div><a href="assets/anuncios/linkedin-1200x627-grafico.jpg" target="_blank" rel="noopener"><img class="pic lift" src="assets/anuncios/linkedin-1200x627-grafico.jpg" alt="LinkedIn · Gráfico" style="height:140px"></a><div class="lab">LinkedIn · Gráfico</div></div></div><div class="num">04</div></section></div>
+<div class="frame"><section class="slide"><div class="pad" style="right:auto;width:420px"><div class="kick">Entrega 03</div><h2>E-mails</h2><p class="lead" style="font-size:20px">Oito envios em quatro públicos, sempre de manhã.</p>
+<div class="note" style="margin-top:24px;line-height:1.7"><b style="color:#fff">A</b> pediram cupom, sem negócio: ter, qui, sex<br><b style="color:#fff">B</b> pediram cupom, negócio aberto: ter, sex<br><b style="color:#fff">C</b> leads sem cupom: ter, sex<br><b style="color:#fff">D</b> restante da base: ter</div>
+<div style="margin-top:30px"><a class="btnx" href="emails/" target="_blank" rel="noopener">Ver os 8 e-mails ↗</a></div></div>
+<div style="position:absolute;left:540px;top:70px;display:flex;gap:26px"><div><div class="lift" style="width:312px;height:700px;overflow:hidden;border-radius:10px;background:#ECEBF3"><iframe src="emails/a1-cupom-prorrogado.html" title="A1 · ter 1/12" loading="lazy" style="border:0;width:624px;height:1400px;transform:scale(.5);transform-origin:0 0;pointer-events:none"></iframe></div><div class="lab">A1 · ter 1/12</div></div><div><div class="lift" style="width:312px;height:700px;overflow:hidden;border-radius:10px;background:#ECEBF3"><iframe src="emails/b2-ultimo-dia.html" title="B2 · sex 4/12" loading="lazy" style="border:0;width:624px;height:1400px;transform:scale(.5);transform-origin:0 0;pointer-events:none"></iframe></div><div class="lab">B2 · sex 4/12</div></div><div><div class="lift" style="width:312px;height:700px;overflow:hidden;border-radius:10px;background:#ECEBF3"><iframe src="emails/c1-mais-uma-chance.html" title="C1 · ter 1/12" loading="lazy" style="border:0;width:624px;height:1400px;transform:scale(.5);transform-origin:0 0;pointer-events:none"></iframe></div><div class="lab">C1 · ter 1/12</div></div></div><div class="num">05</div></section></div>
+<div class="frame"><section class="slide"><div class="pad"><div class="kick">Entrega 04</div><h2>Ajustes nas LPs de MBAs</h2><p class="lead" style="font-size:20px">Mesma página, com o novo prazo.</p></div>
+<div class="grid" style="top:320px;grid-template-columns:repeat(4,1fr);gap:22px">
+<div class="card hi"><div class="n">01</div><h3>Faixa no topo</h3><p>“Black Friday prorrogada até sexta, 4/12”.</p></div>
+<div class="card"><div class="n">02</div><h3>Prazo</h3><p>Data final e contagem regressiva passam para 4/12, às 23h59.</p></div>
+<div class="card"><div class="n">03</div><h3>Selo e cupom</h3><p>Selo animado com PRORROGADA. Cupom BF40 valendo até 4/12.</p></div>
+<div class="card"><div class="n">04</div><h3>FAQ e rodapé</h3><p>Validade atualizada e texto de oferta prorrogada nas condições.</p></div></div>
+<div class="src">Entrega dos ajustes na segunda, 30/11, para entrar no ar na terça, 1/12.</div><div class="num">06</div></section></div>
+<div class="frame"><section class="slide"><div class="pad"><div class="kick">Entrega 05</div><div style="display:flex;align-items:center;justify-content:space-between;gap:26px;margin-top:18px"><h2 style="margin:0">GIFs para as páginas</h2><div style="display:flex;gap:12px"><a class="btnx" href="pecas.html#selos" target="_blank" rel="noopener">Abrir os GIFs ↗</a></div></div></div><p class="lead" style="position:absolute;left:96px;top:200px;font-size:20px">Um selo por cupom, com PRORROGADA. Em 80, 160 e 400 px.</p>
+<div style="position:absolute;left:96px;right:96px;top:290px;display:grid;grid-template-columns:repeat(3,1fr);gap:34px"><div><a href="assets/selo-prorrogada-40.gif" target="_blank" rel="noopener"><img class="pic" src="assets/selo-prorrogada-40.gif" alt="Selo 40%" style="width:100%;box-shadow:0 0 0 1px #3366FF99,0 0 50px #3366FF55"></a><div class="lab">40% · MBAs · BF40</div></div><div><a href="assets/selo-prorrogada-50.gif" target="_blank" rel="noopener"><img class="pic" src="assets/selo-prorrogada-50.gif" alt="Selo 50%" style="width:100%;box-shadow:0 0 0 1px #7B3FF299,0 0 50px #7B3FF255"></a><div class="lab">50% · certificação · BF50</div></div><div><a href="assets/selo-prorrogada-70.gif" target="_blank" rel="noopener"><img class="pic" src="assets/selo-prorrogada-70.gif" alt="Selo 70%" style="width:100%;box-shadow:0 0 0 1px #1FB8FF99,0 0 50px #1FB8FF55"></a><div class="lab">70% · curta duração · BF70</div></div></div><div class="num">07</div></section></div>
+<script>
+function $(id){return document.getElementById(id)}
+/* escala e modo apresentação */
+var frames=[].slice.call(document.querySelectorAll('.frame')),cur=0;
+frames.forEach(function(f,i){var n=f.querySelector('.num');if(n)n.textContent=String(i+1).padStart(2,'0')});
+function fit(){
+  var pres=document.body.classList.contains('present');
+  frames.forEach(function(f){
+    var sl=f.querySelector('.slide'),W=f.clientWidth,H=f.clientHeight;
+    if(!W)return;
+    var s=pres?Math.min(W/1600,H/900):W/1600;
+    sl.style.setProperty('--s',s);
+    sl.style.left=pres?((W-1600*s)/2)+'px':'0';sl.style.top=pres?((H-900*s)/2)+'px':'0';
+  });
+}
+function show(n){cur=Math.max(0,Math.min(frames.length-1,n));frames.forEach(function(f,k){f.classList.toggle('on',k===cur)});fit()}
+function toggle(){
+  if(!document.body.classList.contains('present')){
+    var y=window.scrollY,best=0;frames.forEach(function(f,k){if(f.offsetTop-80<=y)best=k});cur=best;
+    document.body.classList.add('present');show(cur);
+  }else{document.body.classList.remove('present');fit();frames[cur].scrollIntoView()}
+}
+$('btn').onclick=toggle;
+addEventListener('resize',fit);
+addEventListener('keydown',function(e){
+  if(e.key==='p'||e.key==='P'){toggle();return}
+  if(!document.body.classList.contains('present'))return;
+  if(['ArrowRight','ArrowDown',' ','PageDown'].indexOf(e.key)>-1){e.preventDefault();show(cur+1)}
+  if(['ArrowLeft','ArrowUp','PageUp'].indexOf(e.key)>-1){e.preventDefault();show(cur-1)}
+  if(e.key==='Escape'){document.body.classList.remove('present');fit()}
+});
+fit();
+
+</script>
+</body>
+</html>
