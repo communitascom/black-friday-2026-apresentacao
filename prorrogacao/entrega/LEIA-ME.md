@@ -11,6 +11,7 @@ Variações: "grafico" (sem personagem) e "leticia" (com personagem). Selo PRORR
 | 04-animacoes | 10 s, 1:1 e 9:16, gráfico e Letícia (4 MP4) |
 | 05-selos | GIFs animados 40, 50 e 70% com PRORROGADA, em 80, 160 e 400 px (9 GIF) |
 | 06-emails | 8 HTMLs por público (A a D), imagens, e a folha de textos `copy-emails-prorrogacao.md` |
+| 07-banners | Banners 728x90 (desktop) e 300x250 (mobile): PNG 1x e 2x e GIF animado leve (53 KB e 70 KB, 6 s em loop); `fonte/` tem o HTML e os scripts |
 
 ## E-mails
 - Públicos: A (pediram cupom, sem negócio no CRM), B (pediram cupom, negócio aberto), C (leads da campanha, sem cupom), D (restante da base).
